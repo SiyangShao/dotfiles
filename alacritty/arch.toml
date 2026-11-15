@@ -1,6 +1,6 @@
 
 [terminal.shell]
-args = [ "-l", "-c", "ssh z14 -t zellij attach --index 0 --create" ]
+args = [ "-l", "-c", "ssh z14 -t /home/shaosy/.cargo/bin/zellij attach --index 0 --create" ]
 
 program = "/bin/zsh"
 
