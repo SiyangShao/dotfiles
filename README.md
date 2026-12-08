@@ -36,6 +36,7 @@ bash install.sh claude nvim  # multiple components
 |-----------|--------|-------------|
 | [aerospace](aerospace/) | `~/.aerospace.toml` | Tiling window manager |
 | [alacritty](alacritty/) | `~/.config/alacritty/` | Terminal emulator |
+| [ghostty](ghostty/) | `~/.config/ghostty/` | Terminal emulator |
 | [claude](claude/) | `~/.claude/CLAUDE.md` | Global Claude Code config |
 | [karabiner](karabiner/) | `~/.config/karabiner/karabiner.json` | Keyboard customizer |
 | [nvim](nvim/) | `~/.config/nvim/` | Neovim editor (copies, not symlinks) |

@@ -1,0 +1,29 @@
+# Ghostty main config (local session)
+# Mirrors alacritty/alacritty.toml
+
+command = /bin/zsh -l -c zellij
+term = xterm-256color
+
+config-file = tokyo-night-storm
+
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+
+macos-option-as-alt = true
+
+# Titlebar follows macOS light/dark appearance (like alacritty)
+window-theme = system
+
+# Behave like alacritty: one instance per window (launched via `open -na`)
+quit-after-last-window-closed = true
+
+# Drop all built-in keybinds (tabs/splits/etc. are handled by zellij)
+keybind = clear
+keybind = super+c=copy_to_clipboard
+keybind = super+v=paste_from_clipboard
+keybind = super+q=quit
+keybind = super+equal=increase_font_size:1
+keybind = super+minus=decrease_font_size:1
+keybind = super+zero=reset_font_size
+keybind = super+shift+comma=reload_config
+keybind = shift+enter=text:\x1b\r

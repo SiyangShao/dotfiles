@@ -115,7 +115,7 @@
                         ]
                     },
                     {
-                        "description": "Remap Command + Return for Alacritty with/without shift",
+                        "description": "Remap Option + Return for Ghostty with/without shift",
                         "manipulators": [
                             {
                                 "from": {
@@ -125,7 +125,7 @@
                                         "optional": ["any"]
                                     }
                                 },
-                                "to": [{ "shell_command": "open -na Alacritty --args --config-file ~/.config/alacritty/arch.toml" }],
+                                "to": [{ "shell_command": "open -na Ghostty --args --config-file=$HOME/.config/ghostty/arch" }],
                                 "type": "basic"
                             },
                             {
@@ -136,7 +136,7 @@
                                         "optional": ["any"]
                                     }
                                 },
-                                "to": [{ "shell_command": "open -na Alacritty --args --config-file ~/.config/alacritty/alacritty.toml" }],
+                                "to": [{ "shell_command": "open -na Ghostty" }],
                                 "type": "basic"
                             }
                         ]

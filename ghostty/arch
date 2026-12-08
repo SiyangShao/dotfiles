@@ -1,0 +1,5 @@
+# Ghostty override for z14 remote session
+# Loaded on top of `config` via: --config-file=$HOME/.config/ghostty/arch
+# Mirrors alacritty/arch.toml
+
+command = /bin/zsh -l -c "ssh z14 -t /home/shaosy/.cargo/bin/zellij attach --index 0 --create"
