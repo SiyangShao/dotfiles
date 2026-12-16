@@ -195,6 +195,10 @@ automatically-unhide-macos-hidden-apps = false
     if.app-id = "com.apple.finder"
     run = "layout floating"
 
+[[on-window-detected]]
+    if.app-id = "dev.hehehai.voxtnew"
+    run = "layout floating"
+
 # [workspace-to-monitor-force-assignment]
 #     1 = 'main'
 #     2 = 'secondary'
