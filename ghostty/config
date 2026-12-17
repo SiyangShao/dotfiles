@@ -1,7 +1,8 @@
 # Ghostty main config (local session)
 # Mirrors alacritty/alacritty.toml
 
-command = /bin/zsh -l -c zellij
+command = /bin/zsh -l -c "sleep 0.15 && exec zellij"
+
 term = xterm-256color
 
 config-file = tokyo-night-storm
